@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <title>Sync</title>
+    <meta
+      name="description"
+      content="Interval timer with music. Set your work, rest and rounds, choose a song for every round and train with spoken cues."
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Sync" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="/sync/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/sync/icons/apple-touch-icon.png" />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+      }
+      /* The app scrolls inside its own views; src/web/WebDocument sets the colors. */
+      body {
+        margin: 0;
+        overflow: hidden;
+        overscroll-behavior: none;
+        background: #000;
+        -webkit-tap-highlight-color: transparent;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+      :focus-visible:not(input, textarea) {
+        outline: 2px solid var(--sync-accent-ink, #fff);
+        outline-offset: 2px;
+      }
+      /* Screens behind the current tab keep their state but not their controls:
+         the keyboard must not reach a button nobody can see. */
+      [aria-hidden='true'] :is(a, button, input, select, textarea, [tabindex]) {
+        visibility: hidden;
+        transition: visibility 0s 0.2s;
+      }
+    </style>
+  <link rel="icon" href="/sync/favicon.ico" /></head>
+  <body>
+    <noscript>
+      <p style="color: #fff; font: 16px/1.5 system-ui; padding: 24px">
+        Sync needs JavaScript. Turn it on for this site and reload the page.
+      </p>
+    </noscript>
+    <div id="root"></div>
+  <script src="/sync/_expo/static/js/web/index-e559e482268c8533c6d0110fbfc8fe67.js" defer></script>
+</body>
+</html>
